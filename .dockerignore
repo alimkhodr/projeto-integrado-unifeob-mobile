@@ -1,0 +1,28 @@
+# Arquivos e diretórios que não devem ser copiados para o container
+build/
+.dart_tool/
+.git/
+.github/
+.gitignore
+.metadata
+.packages
+*.log
+*.iml
+.vscode/
+.idea/
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+test/
+
+# Arquivos específicos do Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

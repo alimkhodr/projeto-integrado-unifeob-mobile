@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  flutter-app:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+      - /app/build  # Evita conflitos com build local
+    environment:
+      - FLUTTER_WEB=true
+    stdin_open: true
+    tty: true
+    command: flutter run -d web-server --web-port 5000 --web-hostname 0.0.0.0
