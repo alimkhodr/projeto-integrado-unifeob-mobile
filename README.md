@@ -1,4 +1,4 @@
-# TaskSync - Projeto Integrado Unifeob Mobile
+# Expediente Bar - Projeto Integrado Unifeob Mobile
 
 <p align="left">
   <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
@@ -9,7 +9,7 @@
 
 ## Descrição
 
-TaskSync é um aplicativo móvel de gerenciamento de tarefas desenvolvido em Flutter como parte do Projeto Integrado da Unifeob. O aplicativo oferece uma interface simples e intuitiva para organizar tarefas diárias, permitindo aos usuários adicionar, marcar como concluídas e remover tarefas de forma eficiente.
+É um aplicativo móvel de gerenciamento de tarefas desenvolvido em Flutter como parte do Projeto Integrado da Unifeob. O aplicativo oferece uma interface simples e intuitiva para organizar tarefas diárias, permitindo aos usuários adicionar, marcar como concluídas e remover tarefas de forma eficiente.
 
 ### Funcionalidades
 
@@ -80,6 +80,51 @@ Antes de executar este projeto, você precisará ter instalado:
    # Para listar dispositivos disponíveis
    flutter devices
    ```
+
+## Executando com Docker
+
+### Opção 1: Script Automático
+```bash
+./run-docker.sh
+```
+
+### Opção 2: Comandos Manuais
+```bash
+# Construir e executar
+docker-compose up --build
+
+# Ou se você tem a versão mais nova do Docker:
+docker compose up --build
+```
+
+### Opção 3: Apenas Docker (sem compose)
+```bash
+# Construir a imagem
+docker build -t flutter-ExpedienteBar .
+
+# Executar o container
+docker run -p 5000:5000 -v $(pwd):/app flutter-ExpedienteBar
+```
+
+## Acessando o App
+
+Após executar com Docker, o aplicativo estará disponível em:
+- **Web**: http://localhost:5000
+
+## Desenvolvimento
+
+### Comandos Úteis no Container
+
+```bash
+# Entrar no container em execução
+docker-compose exec flutter-app bash
+
+# Dentro do container, você pode executar:
+flutter pub get          # Instalar dependências
+flutter clean            # Limpar build
+flutter analyze          # Análise de código
+flutter test             # Executar testes
+```
 
 ## Como Usar
 

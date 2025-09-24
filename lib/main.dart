@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(TaskSyncApp());
+  runApp(ExpedienteBarApp());
 }
 
-class TaskSyncApp extends StatelessWidget {
+class ExpedienteBarApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'TaskSync - Projeto Integrado UNIFEOB', // Título atualizado
+      title: 'ExpedienteBar - Projeto Integrado UNIFEOB', // Título atualizado
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
@@ -57,7 +57,7 @@ class _TaskListScreenState extends State<TaskListScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('TaskSync - Lista de Tarefas')),
+      appBar: AppBar(title: Text('Expediente Bar - Lista de Tarefas')),
       body: Column(
         children: [
           Padding(
